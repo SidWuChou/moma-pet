@@ -5,10 +5,11 @@
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.10+-green.svg)
 ![Stars](https://img.shields.io/github/stars/SidWuChou/moma-pet?style=social)
+![Forks](https://img.shields.io/github/forks/SidWuChou/moma-pet?style=social)
 
-**AI-powered pet monitoring with real-time behavior analysis and smart notifications**
+**🤖 AI-powered pet monitoring with real-time behavior analysis - 100% Free & Open Source!**
 
-[📖 Features](#-features) · [🚀 Get Started](#-quick-start) · [💰 Pricing](#-pricing) · [🏠 Home](#-home)
+[📖 Features](#-features) · [🚀 Get Started](#-quick-start) · [🤝 Contribute](#-contributing) · [🏠 Home](#-home)
 
 </div>
 
@@ -19,12 +20,13 @@
 ### 📹 Real-Time Monitoring
 - **Live Camera Feed** - Watch your pet anywhere, anytime
 - **Activity Detection** - Know what your pet is doing (sleeping, eating, playing)
-- **Sound Detection** - Detect barks, meows, and other sounds
+- **Multi-Camera Support** - Monitor multiple pets at once
 
-### 🧠 AI Behavior Analysis
+### 🧠 AI Behavior Analysis (Free!)
 - **Emotion Recognition** - Understand your pet's mood
 - **Need Detection** - Know when they want food, play, or go outside
 - **Health Alerts** - Detect unusual behavior patterns
+- **Sound Interpretation** - What does that bark/meow mean?
 
 ### 🔔 Smart Notifications
 - **Real-Time Alerts** - Get notified immediately when something happens
@@ -73,7 +75,13 @@ cd moma-pet
 # Install dependencies
 pip install -r requirements.txt
 
-# Run
+# Copy config
+cp config.example.yaml config.yaml
+
+# Edit config.yaml with your settings
+vim config.yaml
+
+# Run!
 python moma_pet.py
 ```
 
@@ -83,20 +91,16 @@ python moma_pet.py
 # config.yaml
 camera:
   device: 0  # Camera index or URL
-  fps: 30
   
 pet:
-  type: dog  # dog, cat
+  type: dog  # dog, cat, rabbit, bird, hamster
   name: Buddy
   
 notifications:
   telegram:
     enabled: true
     chat_id: YOUR_CHAT_ID
-    
-ai:
-  model: local  # local or cloud
-  sensitivity: 0.7
+    bot_token: YOUR_BOT_TOKEN
 ```
 
 ---
@@ -120,16 +124,16 @@ ai:
 
 ---
 
-## 💰 Pricing
+## 🤝 Contributing
 
-| Feature | Free | Pro ($9.9/mo) | Enterprise ($49/mo) |
-|---------|------|---------------|-------------------|
-| Camera Feeds | 1 | 5 | Unlimited |
-| AI Analysis | Basic | Advanced | Full |
-| Notifications | Limited | Unlimited | Unlimited |
-| Historical Data | 7 days | 30 days | Unlimited |
-| Multi-user | ❌ | ✅ | ✅ |
-| API Access | ❌ | ❌ | ✅ |
+**100% Free & Open Source!**
+
+This project is completely free to use. If you find it useful:
+
+1. ⭐ **Star the repo** - Help us grow!
+2. 🍴 **Fork it** - Make your own version
+3. 📝 **Contribute** - PRs welcome!
+4. 🐛 **Report bugs** - Help us improve
 
 ---
 
@@ -146,10 +150,16 @@ ai:
 
 ## 🔗 Links
 
-- [Documentation](https://docs.moma-pet.dev)
-- [Discord](https://discord.gg/momapet)
-- [Twitter](https://twitter.com/moma_pet)
-- [Report Issues](https://github.com/SidWuChou/moma-pet/issues)
+- [📖 Documentation](https://github.com/SidWuChou/moma-pet/wiki)
+- [💬 Discord Community](https://discord.gg/momapet)
+- [🐦 Twitter](https://twitter.com/moma_pet)
+- [🐛 Report Issues](https://github.com/SidWuChou/moma-pet/issues)
+
+---
+
+## 📄 License
+
+**MIT License** - Completely free for personal and commercial use!
 
 ---
 
@@ -158,5 +168,7 @@ ai:
 **🐾 Made with ❤️ for pet lovers**
 
 *Know what your pet is thinking*
+
+**⭐ Star us on GitHub! ⭐**
 
 </div>
