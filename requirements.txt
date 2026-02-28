@@ -1,0 +1,12 @@
+# MomaPet Requirements
+opencv-python>=4.8.0
+aiohttp>=3.9.0
+pyyaml>=6.0
+numpy>=1.26.0
+python-telegram-bot>=20.0
+requests>=2.31.0
+
+# Optional: ML models
+# ultralytics>=8.0.0  # YOLO for object detection
+# torch>=2.0.0  # PyTorch
+# torchvision>=0.15.0

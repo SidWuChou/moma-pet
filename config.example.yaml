@@ -1,0 +1,34 @@
+# MomaPet Configuration
+# Copy this to config.yaml and customize
+
+# Camera Settings
+camera_device: 0  # Camera index (0 for default webcam)
+camera_fps: 30
+
+# Pet Information
+pet_type: dog  # dog, cat, rabbit, bird, hamster
+pet_name: Buddy  # Your pet's name
+
+# Detection Settings
+detection_threshold: 0.5  # Confidence threshold for detection
+alert_threshold: 0.7  # Threshold for sending alerts
+
+# Notifications - Telegram
+telegram_enabled: false
+telegram_token: YOUR_BOT_TOKEN
+telegram_chat_id: YOUR_CHAT_ID
+
+# Notifications - Discord
+discord_enabled: false
+discord_webhook: YOUR_WEBHOOK_URL
+
+# Notifications - Email
+email_enabled: false
+email_smtp: smtp.gmail.com
+email_port: 587
+email_username: your_email@gmail.com
+email_password: your_app_password
+
+# AI Settings
+ai_model: local  # local or cloud
+sensitivity: 0.7  # 0.0 to 1.0
