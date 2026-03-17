@@ -159,7 +159,21 @@ This project is completely free to use. If you find it useful:
 
 ## 📄 License
 
-**MIT License** - Completely free for personal and commercial use!
+**MIT License** - 100% 开源免费！
+
+永远免费，永费开源。无付费墙，无隐藏费用。
+
+---
+
+## 💝 支持 MomaPet
+
+如果你喜欢 MomaPet，可以：
+
+- ⭐ **Star 我们** - GitHub 上点个星
+- 🍴 **Fork 并贡献** - 提交 Pull Request
+- 💬 **参与讨论** - Issues 和 Discussions
+- 💖 **赞助我们** - [GitHub Sponsors](https://github.com/sponsors/SidWuChou)
+- 📢 **分享项目** - 告诉你的朋友
 
 ---
 
@@ -168,6 +182,8 @@ This project is completely free to use. If you find it useful:
 **🐾 Made with ❤️ for pet lovers**
 
 *Know what your pet is thinking*
+
+**永远免费，永远开源**
 
 **⭐ Star us on GitHub! ⭐**
 

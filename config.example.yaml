@@ -1,34 +1,131 @@
-# MomaPet Configuration
-# Copy this to config.yaml and customize
+# MomaPet Configuration Example
+# Copy this file to config.yaml and fill in your settings
 
-# Camera Settings
-camera_device: 0  # Camera index (0 for default webcam)
-camera_fps: 30
+# Camera Configuration
+camera:
+  # Camera device index (0 for default) or URL for IP camera
+  device: 0
+  # Resolution: 480p, 720p, 1080p
+  resolution: 720p
+  # FPS (frames per second)
+  fps: 30
+  # Enable recording
+  recording: true
+  # Recording directory
+  recording_dir: ./recordings
 
 # Pet Information
-pet_type: dog  # dog, cat, rabbit, bird, hamster
-pet_name: Buddy  # Your pet's name
+pet:
+  # Pet type: dog, cat, rabbit, bird, hamster
+  type: dog
+  # Pet name
+  name: Buddy
+  # Pet breed (optional)
+  breed: Golden Retriever
+  # Pet age (optional)
+  age: 3
 
-# Detection Settings
-detection_threshold: 0.5  # Confidence threshold for detection
-alert_threshold: 0.7  # Threshold for sending alerts
+# AI Configuration
+ai:
+  # AI Provider: minimax, openai, claude
+  provider: minimax
+  # API Key
+  api_key: YOUR_API_KEY_HERE
+  # Model name
+  model: MiniMax-M2.5
+  # Temperature (0.0-1.0)
+  temperature: 0.7
+  # Max tokens
+  max_tokens: 500
 
-# Notifications - Telegram
-telegram_enabled: false
-telegram_token: YOUR_BOT_TOKEN
-telegram_chat_id: YOUR_CHAT_ID
+# Detection Configuration
+detection:
+  # Enable activity detection
+  activity_detection: true
+  # Enable sound detection
+  sound_detection: true
+  # Enable emotion recognition
+  emotion_recognition: true
+  # Detection sensitivity (0.1-1.0)
+  sensitivity: 0.7
+  # Minimum confidence threshold
+  confidence_threshold: 0.6
 
-# Notifications - Discord
-discord_enabled: false
-discord_webhook: YOUR_WEBHOOK_URL
+# Notification Configuration
+notifications:
+  # Enable notifications
+  enabled: true
+  # Notification channels
+  channels:
+    # Telegram
+    telegram:
+      enabled: false
+      bot_token: YOUR_BOT_TOKEN
+      chat_id: YOUR_CHAT_ID
+    
+    # Discord
+    discord:
+      enabled: false
+      webhook_url: YOUR_WEBHOOK_URL
+    
+    # Email
+    email:
+      enabled: false
+      smtp_server: smtp.gmail.com
+      smtp_port: 587
+      sender_email: YOUR_EMAIL
+      sender_password: YOUR_PASSWORD
+      recipient_email: YOUR_RECIPIENT_EMAIL
+  
+  # Alert triggers
+  triggers:
+    # Alert when pet is alone for too long
+    alone_timeout: 3600  # seconds
+    # Alert on unusual behavior
+    unusual_behavior: true
+    # Alert on health concerns
+    health_alert: true
 
-# Notifications - Email
-email_enabled: false
-email_smtp: smtp.gmail.com
-email_port: 587
-email_username: your_email@gmail.com
-email_password: your_app_password
+# Database Configuration
+database:
+  # Database type: sqlite, postgresql, mysql
+  type: sqlite
+  # Database path (for sqlite)
+  path: ./moma_pet.db
+  # Keep data for (days)
+  retention_days: 90
 
-# AI Settings
-ai_model: local  # local or cloud
-sensitivity: 0.7  # 0.0 to 1.0
+# Logging Configuration
+logging:
+  # Log level: DEBUG, INFO, WARNING, ERROR
+  level: INFO
+  # Log file
+  file: ./logs/moma_pet.log
+  # Max log file size (MB)
+  max_size: 100
+  # Number of backup log files
+  backup_count: 5
+
+# Report Configuration
+reports:
+  # Generate daily report
+  daily_report: true
+  # Report time (HH:MM)
+  report_time: "20:00"
+  # Report format: text, json, html
+  format: text
+  # Report directory
+  directory: ./reports
+
+# Advanced Settings
+advanced:
+  # Enable debug mode
+  debug: false
+  # Enable API server
+  api_server: true
+  # API server port
+  api_port: 8000
+  # Enable web UI
+  web_ui: true
+  # Web UI port
+  web_ui_port: 3000

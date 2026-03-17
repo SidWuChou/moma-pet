@@ -1,0 +1,44 @@
+version: '3.8'
+
+services:
+  moma-pet:
+    build: .
+    container_name: moma-pet
+    volumes:
+      - ./config.yaml:/app/config.yaml
+      - ./recordings:/app/recordings
+      - ./logs:/app/logs
+      - ./reports:/app/reports
+      - /dev/video0:/dev/video0  # Camera device
+    ports:
+      - "8000:8000"  # API server
+      - "3000:3000"  # Web UI
+    environment:
+      - PYTHONUNBUFFERED=1
+      - LOG_LEVEL=INFO
+    restart: unless-stopped
+    networks:
+      - moma-network
+
+  # Optional: PostgreSQL for data storage
+  postgres:
+    image: postgres:15-alpine
+    container_name: moma-pet-db
+    environment:
+      POSTGRES_DB: moma_pet
+      POSTGRES_USER: moma
+      POSTGRES_PASSWORD: moma_secure_password
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    restart: unless-stopped
+    networks:
+      - moma-network
+
+networks:
+  moma-network:
+    driver: bridge
+
+volumes:
+  postgres_data:
